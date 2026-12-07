@@ -1,0 +1,42 @@
+TEXT FILE ANALYZER REPORT
+==============================
+Input filename: sample.txt
+Date and time: 07-12-2026 10:38:51 PM
+
+FILE STATISTICS
+Lines: 4
+Words: 28
+Characters (including spaces and newlines): 229
+
+UNIQUE WORDS (ALPHABETICAL)
+analysis, and, contact, data, easy, for, friendly, is, learning, matters, or, powerful, python, support, useful, yes
+
+WORD FREQUENCIES
+analysis: 1
+and: 2
+contact: 2
+data: 2
+easy: 1
+for: 2
+friendly: 1
+is: 4
+learning: 1
+matters: 1
+or: 1
+powerful: 1
+python: 5
+support: 1
+useful: 2
+yes: 1
+
+TOP 5 MOST FREQUENT WORDS
+python: 5
+is: 4
+and: 2
+contact: 2
+data: 2
+
+EMAIL IDS
+info@example.com
+help@example.com
+team@college.edu

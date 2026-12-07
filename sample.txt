@@ -1,0 +1,4 @@
+Python is easy. Python is powerful!
+Python is useful for data analysis, and DATA matters.
+Contact: info@example.com. For support, contact help@example.com or team@college.edu.
+Learning Python? Yes, python is friendly and useful.
